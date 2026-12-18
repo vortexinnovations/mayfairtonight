@@ -52,7 +52,7 @@ This is less of a factor if you have a table booked. A booking overrides most ot
 
 ### More Accessible
 
-- **[99 Regent Street](/clubs/99-regent-street) (formerly Cuckoo Club)**: Open Wednesday to Saturday, 11pm to 4am. Guestlist by request with mixed groups welcome, and tables from £600 that cover entry for the group. The door is 19+ with physical photo ID and the dress code is elegant and enforced.
+- **[99 Regent Street](/clubs/99-regent-street) (formerly Cuckoo Club)**: Open Wednesday to Saturday, 11pm to 4am. Guestlist by request with mixed groups welcome, and tables from £600 that cover entry for the group. The door is 19+ with physical photo ID and the dress code is elegant and strictly checked.
 - **[BEAT London](/clubs/beat-london)**: More relaxed door than most. Music-first venue on Margaret Street in Fitzrovia, just north of Mayfair.
 - **[The Box](/clubs/the-box-london)**: More exclusive than most on this tier. Table bookings or guestlist strongly recommended.
 - **[Dear Darling](/clubs/dear-darling)**: Cocktail bar door, smart dress is enough.

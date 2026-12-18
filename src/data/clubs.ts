@@ -198,7 +198,7 @@ export const clubs: Club[] = [
     location: "99 Regent Street, London W1B 4EZ",
     area: "Mayfair",
     musicPolicy: ["Hip-Hop", "RnB", "House"],
-    dressCode: "Elegant and enforced. No sportswear, running trainers, shorts, caps or fancy dress; clean minimal trainers are at the door's discretion.",
+    dressCode: "Elegant and strictly checked. No sportswear, running trainers, shorts, caps or fancy dress; clean minimal trainers are at the door's discretion.",
     dressCodeNotes: "Black is the safe choice. Entry is 19+ with physical photo ID, a year older than most London doors.",
     tableMinimum: "£600",
     openNights: ["Wednesday", "Thursday", "Friday", "Saturday"],

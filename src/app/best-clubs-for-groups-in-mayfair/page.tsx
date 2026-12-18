@@ -73,7 +73,7 @@ const groupRecommendations: GroupRecommendation[] = [
         slug: "99-regent-street",
         why: "99 Regent Street (formerly Cuckoo Club) gives a work night two floors under one roof, two minutes from Piccadilly Circus: open-format hip hop and RnB in the main room upstairs, house downstairs, with both floors running on Friday and Saturday. For a bigger team, private events and corporate hire are arranged through us.",
         guestlistOrTables:
-          "Guestlist is by request and mixed groups are welcome. A table from £600 minimum spend, spent on drinks, covers entry for the whole group, and VIP and larger tables are on request. Brief the team before the night: the dress code is elegant and enforced, and everyone needs physical photo ID for the 19+ door.",
+          "Guestlist is by request and mixed groups are welcome. A table from £600 minimum spend, spent on drinks, covers entry for the whole group, and VIP and larger tables are on request. Brief the team before the night: the dress code is elegant and strictly checked, and everyone needs physical photo ID for the 19+ door.",
         approxGroupCost:
           "Tables from £600 min spend, covering entry for the group. Guestlist entry from free to about £50, depending on the night and arrival time. Private hire terms on request.",
         bestNight: "Friday or Saturday for both floors. Wednesday and Thursday open one floor.",

@@ -392,7 +392,7 @@ export default function GirlsGuestlistPage() {
               <span className="text-gold font-medium">Dear Darling & Selene:</span>{" "}Classic elegance. Little black dress territory. Understated polish over statement pieces.
             </p>
             <p className="text-sm text-gray-300">
-              <span className="text-gold font-medium">99 Regent Street:</span>{" "}Elegant, and enforced at the door. Black is the safe choice. No sportswear, shorts, caps or fancy dress.
+              <span className="text-gold font-medium">99 Regent Street:</span>{" "}Elegant, and strictly checked at the door. Black is the safe choice. No sportswear, shorts, caps or fancy dress.
             </p>
             <p className="text-sm text-gray-300">
               <span className="text-gold font-medium">Reign London:</span>{" "}Full glamour. Evening dresses and heels. The showclub atmosphere demands it.
